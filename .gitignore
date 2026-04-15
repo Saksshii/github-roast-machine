@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Test results
+TestResults/
+
+# Local environment
+.env
+appsettings.local.json
+
+# macOS
+.DS_Store
